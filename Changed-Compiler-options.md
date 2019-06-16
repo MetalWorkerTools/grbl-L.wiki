@@ -9,7 +9,7 @@ _**#define HOMING_SINGLE_AXIS_COMMANDS // Default disabled. Uncomment to enable.
 
 ***
 
-The electrical interference caused by powering the lathe (starting the spindle motor) can activate (trigger) the limit switches. By enabling the GRBL software debounce, false triggers can be prevented.
+Electrical interference caused by powering the lathe on and off (starting the spindle motor), can trigger the limit switches. By enabling the GRBL software debounce, false triggers can be prevented.
 
 _**#define ENABLE_SOFTWARE_DEBOUNCE	// Default disabled. Uncomment to enable.**_
 ***
