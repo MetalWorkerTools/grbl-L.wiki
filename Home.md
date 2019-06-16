@@ -6,7 +6,6 @@ New features in the upcoming [CNCL](https://www.microsoft.com/store/apps/9P42TB5
 
 The modifications are described in this Wiki. For all other information read the GRBL Wiki [GRBL Wiki](https://github.com/gnea/grbl/wiki)
 
-To 
 
 
 
