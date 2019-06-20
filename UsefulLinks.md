@@ -1,4 +1,4 @@
-The GRBL-L-Mega version for running on a Arduino Mega  
+The GRBL-L-Mega version for running on an Arduino Mega  
 [grbl-L-Mega](https://github.com/HuubBuis/grbl-L-Mega)
 ***
 Documentation of my mini lathe 100 $ CNC conversion and modifications  
