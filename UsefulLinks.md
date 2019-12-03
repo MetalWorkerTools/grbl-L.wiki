@@ -9,3 +9,6 @@ Connecting GRBL using Bluetooth or WiFi
 ***
 My software for an easy way to use GRBL on a Lathe  
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H)
+***
+My software to use GRBL for a rotary table  
+[CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G)
