@@ -1,2 +1,3 @@
 GRBL doesn't support threading at the moment. There are some implementations ([CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) and [grblgru](https://www.grblgru.com)) that support threading by using a stepper for driving the spindle. This works very well but it takes some effort to implement.  
-I have added spindle sync threading (G33) to the [GRBL-L](https://github.com/MetalWorkerTools/grbl-L) (Arduino Uno) and [GRBL-L-Mega](https://github.com/MetalWorkerTools/grbl-L-Mega) (Arduino Mega) version.
+I have added spindle sync threading (G33) to the [GRBL-L](https://github.com/MetalWorkerTools/grbl-L) (Arduino Uno) and [GRBL-L-Mega](https://github.com/MetalWorkerTools/grbl-L-Mega) (Arduino Mega) version. G33 threading is supported by [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H).
+
