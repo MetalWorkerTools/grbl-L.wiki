@@ -1,6 +1,6 @@
 [**Home**](https://github.com/MetalWorkerTools/grbl-L/wiki)  
 [**Changed Compiler Options**](https://github.com/MetalWorkerTools/grbl-L/wiki/Changed-Compiler-options)  
-[**How it works**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/How-it-works)  
+[**Threading how it works**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/How-it-works)  
 [**Threading setup and use**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/Threading-setup-and-use)  
 [**Threading Code explanation**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/Threading-Code-explanation)  
 [**Probing**](https://github.com/MetalWorkerTools/grbl-L/wiki/Probing)  
