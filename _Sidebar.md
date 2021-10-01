@@ -5,7 +5,7 @@
 [**Threading Code explanation**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/Threading-Code-explanation)  
 [**Probing**](https://github.com/MetalWorkerTools/grbl-L/wiki/Probing)  
 [**Good to know**](https://github.com/MetalWorkerTools/grbl-L/wiki/Good-to-know)  
-[**Known issues**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/Know-Issues)  
+[**Known issues**](https://github.com/MetalWorkerTools/grbl-L/wiki/Know-Issues)  
 [**Useful Links**](https://github.com/MetalWorkerTools/grbl-L/wiki/UsefulLinks)  
 
 
