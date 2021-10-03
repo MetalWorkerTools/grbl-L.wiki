@@ -11,7 +11,10 @@ The homing sequence on a lathe (first X than Z) differs from a milling machine (
 Electrical interference caused by powering the lathe on and off (starting the spindle motor), can trigger the limit switches. By enabling GRBL software debounce, false triggers can be prevented.  
 _**#define ENABLE_SOFTWARE_DEBOUNCE	// Default disabled. Uncomment to enable.**_
 ***
-
-
+## Added options:
+Lichuan A4 servo's, in step/dir mode, require a delay of at least 100 ms between the motor enable signal and the first step pulse. After stopping, they require time to completely stop the motor. The delay (ms) is linked to grbl setting $1 that is already in use for compiler option #define STEP_PULSE_DELAY 
+_**#define STEP_ENABLE_DELAY // Step enable and disable delay in milliseconds. Used for running servo's in step-dir mode (Lichuan)  // default enabled**_ 
+***
 ## Disabled options:  
-None
+**None**
+ 
