@@ -5,7 +5,7 @@
 [**Threading Code explanation**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/Threading-Code-explanation)  
 [**Lichuan A4 servo's**](https://github.com/MetalWorkerTools/grbl-L/wiki/Lichuan-A4-servo-in-step-dir-mode)  
 [**Good to know**](https://github.com/MetalWorkerTools/grbl-L/wiki/Good-to-know)  
-[**Known issues**](https://github.com/MetalWorkerTools/grbl-L/issues)  
+[**Known issues**](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki/Know-Issues)  
 [**Useful Links**](https://github.com/MetalWorkerTools/grbl-L/wiki/UsefulLinks)  
 
 
