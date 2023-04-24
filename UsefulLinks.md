@@ -2,10 +2,10 @@ The GRBL-L-Mega version for running on an Arduino Mega
 [grbl-L-Mega](https://github.com/HuubBuis/grbl-L-Mega)
 ***
 Documentation of my mini lathe 100 $ CNC conversion and modifications  
-[mini lathe 100 $ CNC conversion](http://www.mwt.messageboard.nl/viewtopic.php?f=6&t=15)
+[mini lathe 100 $ CNC conversion](https://github.com/MetalWorkerTools/CNCL/wiki/My-Lathe)
 ***
 Connecting GRBL using Bluetooth or WiFi  
-[Bluetooth or WiFi Connection](http://www.mwt.messageboard.nl/viewforum.php?f=4)
+[Bluetooth or WiFi Connection](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections)
 ***
 My software for an easy way to use GRBL on a Lathe  
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H)
